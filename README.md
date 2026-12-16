@@ -33,6 +33,7 @@ These icons provide more information about the tools:
 ### Audio processing, transcription and analysis
 
 - [aTrain](https://github.com/aTrainTranscription/aTrain) 💻: GUI tool for offline transcription of speech recordings, including speaker diarization, utilizing state-of-the-art machine learning models
+- [Knovum](https://github.com/madebyzan/knovum) 💻: local-first knowledge workspace that transcribes interview recordings with speaker diarization, OCRs scanned documents and answers questions with citations resolving to the source page, paragraph or audio timestamp; macOS and Windows, and answers need a model you configure, so a local Ollama endpoint keeps them on the device
 - [noScribe](https://noscribe.de/en/) 💻: Free, open source interview transcription with AI. noScribe is used wherever particularly sensitive audio data is handled - in journalism, medicine, companies, government agencies and NGOs
 - [Praat](https://www.praat.org/) 💻: standard open source tool for phonetic analysis of speech
 
